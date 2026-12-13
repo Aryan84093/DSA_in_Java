@@ -19,6 +19,7 @@ public class BasicOfString {
         System.out.println(last_name.contains("Kumar"));
         System.out.println(first_name.isEmpty());
         System.out.println(last_name.isBlank());
+        System.out.println(last_name.replace("a","t"));  //Replace the all char 'a' with 't'.
 
         char arr[] = last_name.toCharArray();  //Convert String to Array of characters.
         for(char ch:arr){
