@@ -1,0 +1,53 @@
+import java.util.Scanner;
+public class BasicOfString {
+    public static void main(String[] args) {
+         // String Creation
+        String first_name  = "Aryan";
+        //    OR
+        String last_name = new String("Kumar Saw");
+        System.out.println(first_name+" "+last_name);
+
+
+         //Access character in String and some pre-defined methods
+
+        System.out.println(first_name.charAt(0));
+        System.out.println(last_name.length());
+        System.out.println(first_name.toUpperCase());
+        System.out.println(last_name.toLowerCase());
+
+        System.out.println(first_name.substring(0,4));
+        System.out.println(last_name.contains("Kumar"));
+        System.out.println(first_name.isEmpty());
+        System.out.println(last_name.isBlank());
+
+        char arr[] = last_name.toCharArray();  //Convert String to Array of characters.
+        for(char ch:arr){
+            System.out.println(ch);
+        }
+
+        int num = 1234;
+        String numbers=String.valueOf(num); // Convert number literal to string literal.
+        System.out.println(num + 1);
+        System.out.println(numbers+1);
+
+
+        String demo = "My, name, is, Aryan, Saw";
+        String sp[] = demo.split(","); //Split the string on the basis of some criteria like ("," " " "."  etc)
+        for(String str:sp){
+            System.out.println(str);
+        }
+        // Comparing methods in String
+
+        System.out.println(first_name == last_name); // checks for references i.e ref(first_name) is equal to ref(last_name) ?
+        System.out.println(first_name.equalsIgnoreCase(last_name)); // checks for actual content irrespective of case sensitivity.
+        System.out.println(first_name.equals(last_name)); // checks foe actual content only.
+
+
+        //String Input Using Scanner Class
+
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the String: ");
+        String str = sc.nextLine();
+        System.out.println("String is: "+str);
+    }
+}
