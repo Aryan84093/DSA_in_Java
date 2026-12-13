@@ -1,3 +1,5 @@
+//----------------------------------BASIC OF STRING----------------------------------//
+1.
 import java.util.Scanner;
 public class BasicOfString {
     public static void main(String[] args) {
@@ -52,3 +54,95 @@ public class BasicOfString {
         System.out.println("String is: "+str);
     }
 }
+
+
+//----------------------------------Printing The Characters of String-------------------------//
+2.
+public class PrintCharacters {
+    public static void main(String[] args) {
+        String str = "Aryan Kumar Saw";
+        for(int i=0;i<str.length();i++){
+            System.out.print(str.charAt(i)+" ");
+        }
+    }
+}
+
+//-----------------------------------------------COUNT CHARACTERS IN STRING---------------------//
+3.
+public class CountLength {
+    public static int countLength(String str){
+        int count = 0;
+        int n = str.length();
+        for(int i=0;i<str.length();i++){
+            count++;
+        }
+        return count;
+    }
+    public static void main(String[] args) {
+        String str1  = "Aryan Saw";
+        int result = countLength(str1);
+        System.out.println(result);
+    }
+}
+
+
+//-----------------------------------COUNT VOWELS---------------------------------------//
+4.
+public class CountVowels {
+    public static int countVowels(String str){
+        int vowel_count = 0;
+        for(int i=0;i<str.length();i++){
+            char ch = str.charAt(i);
+            if(ch== 'a' || ch=='e' || ch=='i' || ch=='o' || ch=='u') {
+                vowel_count++;
+            }
+        }
+        return vowel_count;
+    }
+
+    public static void main(String[] args) {
+        String str2 = "Aryan Kumar Saw";
+        str2 = str2.toLowerCase();
+        int result = countVowels(str2);
+        System.out.println(result);
+    }
+}
+
+//----------------------------------------REVERSE THE STRING WITHOUT REVERSE METHOD------------------------//
+5.
+public class ReverseString {
+    public static void stringReverse(String str) {
+        int len = str.length();
+        for(int i=len-1;i>=0;i--){
+            System.out.print(str.charAt(i));
+        }
+    }
+    public static void main(String[] args) {
+        String str2 = "aryan";
+        stringReverse(str2);
+    }
+}
+
+//-----------------------------------------PALINDROME CHECK----------------------------------------------//
+6.
+public class Palindrome {
+    public static String reverse(String str) {
+        String res = "";
+        int n = str.length();
+        for(int i= n-1;i>=0;i--){
+            res += str.charAt(i);
+        }
+        return res;
+    }
+    public static void main(String[] args) {
+        String str = "madam";
+        String result = reverse(str);
+        if(result.equals(str)){
+            System.out.println("String is palindrome");
+        }
+        else{
+            System.out.println("String is not palindrome");
+        }
+    }
+}
+
