@@ -1,0 +1,132 @@
+//---------------------------------------COUNT CONSONANTS-------------------------------------//
+1.
+public class CountConsonants {
+    public static int countConsonants(String str){
+        int count = 0;
+        int n = str.length();
+        for(int i=0;i<n-1;i++){
+            char ch = str.charAt(i);
+            if(!(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u'|| ch==' ')){
+                count++;
+            }
+        }
+        return count;
+    }
+    public static void main(String[] args) {
+        String demo = "This is a String Example to demonstrate How to count consonants";
+        demo = demo.toLowerCase();
+        int res = countConsonants(demo);
+        System.out.println(res);
+
+    }
+}
+
+//------------------------------------------CONVERSION TO UPPERCASE WITHOUT BIULT-TN METHOD------------------------//
+2.
+public class UpperCaseConversion {
+    static String toUpperCase(String str){
+        String res = "";
+        for(int i=0;i<str.length();i++){
+            char upp = str.charAt(i);
+            if(upp >='a' && upp<='z'){
+                upp =  (char) (upp -32);
+                res += upp;
+            }
+            else{
+                res += upp;
+            }
+        }
+        return res;
+    }
+    public static void main(String[] args) {
+        String str = "Aryan Kumar Saw";
+        System.out.println(toUpperCase(str));
+    }
+}
+
+
+//----------------------------------------------FREQUENCY OF A TARGET CHARACTER------------------------------------//
+3
+public class FrequencyOfCharacter {
+    static int countFrequency(String str,char target){
+        int count = 0;
+        for(int  i=0;i<str.length();i++){
+            if(str.charAt(i) == target){
+                count++;
+            }
+        }
+        return count;
+    }
+    public static void main(String[] args) {
+        String str = "aaaabbbccccaadddef";
+        int res = countFrequency(str,'a');
+        System.out.println("Frequency of a is: "+res);
+    }
+}
+
+//---------------------------------------------------REMOVE SPACES FROM THE STRING---------------------------------//
+4.
+public class RemoveSpace {
+    static String removeSpace(String str){
+        int n = str.length();
+        String res  = "";
+        for(int i=0;i<n;i++){
+            char ch = str.charAt(i);
+            if(!(ch == ' ')){
+                res += ch;
+            }
+        }
+        return res;
+    }
+    public static void main(String[] args) {
+        String str  = "This is a demo String Example";
+        System.out.println(removeSpace(str));
+    }
+}
+
+//-------------------------------------ONLY DIGIT CHECK IN STRING--------------------------------------------//
+5.
+public class OnlyDigitCheck {
+    static boolean isOnlyDigit(String str){
+        int n = str.length();
+        if(str==null || str.isEmpty()){ // is String empty or blank?
+            return false;
+        }
+        for(int i=0;i<n;i++){
+            char ch = str.charAt(i);
+            if(!(Character.isDigit(ch))){
+                return false;     // Found non-digit
+            }
+        }
+        return true;   // Every character is digit
+    }
+    public static void main(String[] args) {
+        String str ="1042895257258";
+        System.out.println(isOnlyDigit(str));
+    }
+}
+
+//-----------------------------------------COUNT ONLY WORDS IN STRING---------------------------------------------//
+6.
+public class CountWords {
+    static int countWords(String str) {
+        int n = str.length();
+        int count = 0;
+        if(n==0) return 0;
+        else if(str.isBlank()) return 0;
+        else{
+            for(int i=0;i<n;i++){
+                char ch = str.charAt(i);
+                if((Character.isAlphabetic(ch))){
+                    count ++;
+                }
+            }
+        }
+        return count;
+    }
+    public static void main(String[] args) {
+        String str = "This is a demo String Example";
+        System.out.println(countWords(str));
+
+    }
+}
