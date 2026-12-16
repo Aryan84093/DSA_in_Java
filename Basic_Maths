@@ -1,0 +1,115 @@
+//--------------------------------PRINT DIGITS OF NUMBER-----------------------------------------------//
+1.
+public class DigitPrintOfNumber {
+    static void printDigit(int n){
+        while(n!=0){
+            int digit = n % 10;   // gives last digit of n i.e, ( 53217 % 10 ---> 7).
+            System.out.print(digit);
+            n = n / 10;   // Removes last digit of n i.e, ( n = 53217 / 10 = 5321.7 = 53217) because int/int --> int .
+        }
+    }
+    public static void main(String[] args) {
+        int num = 53217;
+        printDigit(num);
+    }
+}
+
+//-----------------------------------------------COUNT NUMBER OF DIGITS-----------------------------------------------------------//
+2.
+public class CountDigitOfNumber {
+    static int count(int n){
+        int count = 0;
+        while(n !=0){
+            int digit = n % 10;
+            count++;  //
+            n = n / 10;
+        }
+        return count;
+    }
+    static void main() {
+        int num = 75375;
+        System.out.println(count(num));
+    }
+}
+
+//------------------------------------------------------SUM OF DIGITS--------------------------------------------------------------------------//
+3.
+public class SumOfDigits {
+    static int digitSum(int num) {
+        int sum = 0;
+        while(num !=0){
+            int digit = num % 10;
+            sum += digit;
+            num = num / 10;
+        }
+        return sum;
+    }
+    static void main() {
+        int num = 75375;
+        int ans =  digitSum(num);
+        System.out.println(ans);
+    }
+}
+
+//----------------------------------------------------------REVERSE NUMBER---------------------------------------------------------------------//
+4.
+public class ReverseANumber {
+    static int reverse(int num) {
+        int rev = 0;
+        while(num !=0){
+           int digit = num % 10;
+           rev = rev * 10 + digit;
+           num = num  / 10;
+        }
+        return rev;
+    }
+    static void main() {
+        int num = 75375;
+        int ans = reverse(num);
+        System.out.println(ans);
+    }
+}
+
+//---------------------------------------------------------PALINDROME CHECK----------------------------------------------------------------------------//
+5.
+public class Palindrome {
+    static int palindrome(int num) {
+        int rev = 0;
+        while(num !=0){
+            int digit = num % 10;
+            rev = rev * 10 + digit;
+            num = num / 10;
+        }
+        return rev;
+    }
+    static void main() {
+        int num = 12251;
+        int reverse = palindrome(num);
+        if(reverse == num){
+            System.out.println("Palindrome");
+        }
+        else{
+            System.out.println("Not Palindrome");
+        }
+    }
+}
+
+//-------------------------------------------------------------PRIME CHECK OF A NUMBER-----------------------------------------------------------------------//
+6.
+public class PrimeCheck {
+    static boolean isPrime(int n){
+        if(n <=1) return false;
+        if(n==2) return true;
+        else{
+            for(int i=3;i<n;i++){
+                if(n%i==0) return false;
+        }
+            return true;
+    }
+    }
+    static void main() {
+        int num = 31;
+        boolean ans = isPrime(num);
+        System.out.println(ans);
+    }
+}
