@@ -43,3 +43,29 @@ Foundational practice solutions for String creation, built-in methods, traversal
 - **Remove Spaces (`RemoveSpace.java`):** Constructs a new string by skipping all whitespace characters.
 - **Only Digit Check (`OnlyDigitCheck.java`):** Verifies whether every character in a non-empty string is a numeric digit using `Character.isDigit()`.
 - **Count Alphabetic Characters (`CountWords.java`):** Counts all alphabetic characters in a string using `Character.isAlphabetic()`.
+
+# Number Practice (Java)
+Foundational practice solutions for digit manipulation, number properties, primes, GCD, and LCM in Java.
+
+## Problems Included
+- **Print Digits of a Number (DigitPrintOfNumber.java):** Extracts and prints each digit of a number in reverse order using the modulo (%) and division (/) operators.
+
+- **Count Number of Digits (CountDigitOfNumber.java):** Iterates through a number by repeatedly dividing by 10 to count and return the total number of digits.
+
+- **Sum of Digits (SumOfDigits.java):** Extracts each digit of a given number and calculates their cumulative sum.
+
+-**Reverse a Number (ReverseANumber.java):** Reconstructs a number in reverse order by shifting digits left (rev * 10 + digit).
+
+- **Palindrome Check (Palindrome.java):** Reverses a given number and compares it with the original value to determine if it is a palindrome.
+
+- **Prime Check (PrimeCheck.java):** Checks whether a given number is prime by testing divisibility.
+
+- **GCD of Two Numbers (GCD.java):** Finds the Greatest Common Divisor (GCD) of two integers using the Euclidean algorithm.
+
+- **LCM of Two Numbers (LCM.java):** Computes the Least Common Multiple (LCM) of two numbers using the relationship LCM * GCD = a * b.
+
+- **Armstrong Number (ArmstrongNumber.java):** Counts the digits of a number and checks whether the sum of each digit raised to the power of the total digit count equals the original number.
+
+- **Perfect Number (PerfectNumber.java):** Finds the proper divisors of a number up to its square root and checks if their sum equals the number itself.
+
+- **Primes in Range (PrimeInRange.java):** Checks each number from 1 up to a given limit n and prints all prime numbers found.
