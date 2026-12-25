@@ -69,3 +69,5 @@ Foundational practice solutions for digit manipulation, number properties, prime
 - **Perfect Number (PerfectNumber.java):** Finds the proper divisors of a number up to its square root and checks if their sum equals the number itself.
 
 - **Primes in Range (PrimeInRange.java):** Checks each number from 1 up to a given limit n and prints all prime numbers found.
+
+- **Binary to Decimal (BinarytoDecimal.java)**: Takes a binary number as input from the user and converts it into its equivalent decimal number.
