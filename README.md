@@ -71,3 +71,5 @@ Foundational practice solutions for digit manipulation, number properties, prime
 - **Primes in Range (PrimeInRange.java):** Checks each number from 1 up to a given limit n and prints all prime numbers found.
 
 - **Binary to Decimal (BinarytoDecimal.java)**: Takes a binary number as input from the user and converts it into its equivalent decimal number.
+
+- **Decimal to Binary (DecimalToBinary.java)**: Takes a decimal number as input from the user and converts it into its equivalent binary number.
