@@ -266,6 +266,26 @@ public class BinarytoDecimal {
         int n = sc.nextInt();
         binaryToDecimal(n);
     }
-
 }
+
+//---------------------------------------------------DECIMAL TO BINARY CONVERSION-------------------------------------------------------//
+
+13.
+public class DecimalToBinary {
+    public static void decimalToBinary(int num){
+        int binary = 0;
+        int pow = 0;
+        while(num!=0){
+            int rem = num % 2;
+            binary = binary +  rem * (int)Math.pow(10,pow);
+            num = num/2;
+            pow++;
+        }
+        System.out.println(binary);
+    }
+    static void main() {
+        decimalToBinary(6);
+    }
+}
+
 
