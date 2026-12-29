@@ -73,3 +73,11 @@ Foundational practice solutions for digit manipulation, number properties, prime
 - **Binary to Decimal (BinarytoDecimal.java)**: Takes a binary number as input from the user and converts it into its equivalent decimal number.
 
 - **Decimal to Binary (DecimalToBinary.java)**: Takes a decimal number as input from the user and converts it into its equivalent binary number.
+
+# Collection Framework Practice (Java)
+
+- Foundational practice solutions exploring the Java Collections Framework, interfaces, and dynamic data structures.
+
+##Problems Included
+
+**Basics of ArrayList (ArraylistMain.java)**: Demonstrates the hierarchy (Collection interface → List sub-interface → ArrayList class), object creation, traversal (Iterator and enhanced for loop), sorting (Collections.sort() in ascending and descending order), and core built-in methods (add, remove, addAll, removeAll, size, clear, get, set, toArray, contains, clone, isEmpty, indexOf, and ensureCapacity).
