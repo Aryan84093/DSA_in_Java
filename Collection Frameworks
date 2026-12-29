@@ -1,0 +1,123 @@
+//-------------------------------------------------------ARRAYLIST------------------------------------------------------------------------//
+
+package List;
+import java.util.*;
+
+public class ArraylistMain {
+    public static void main(String[] args) {
+        //Collection --> Interface
+        //List --> subInterface
+        //ArrayList --> Class
+
+        //-->Creating ArrayList object using ArrayList Class
+        ArrayList<Integer> list1 = new ArrayList<>();
+
+        //-->Creating Arraylist using List interface
+        //List<Integer> list2 = new ArrayList<>();
+
+        //-->Creating Arraylist using Collection interface
+        // Collection<Integer> list3 = new ArrayList<>();
+
+
+        // list.add() --> add elements in list.
+        list1.add(10);
+        list1.add(20);
+        list1.add(30);
+        list1.add(40);
+        System.out.println("Printing List1: " + list1); // [10,20,30,40]
+        System.out.println();
+
+        //list.remove(index) --> remove element from list as per given index.
+        list1.remove(0);
+        System.out.println("Printing List1 after removing element of index 0 :" + list1);
+        System.out.println();
+
+        ArrayList<Integer> list2 = new ArrayList<>();
+        list2.add(101);
+        list2.add(102);
+        list2.add(103);
+        list2.add(20);
+
+        System.out.println("Printing List2: " + list2);
+        System.out.println();
+
+        list1.addAll(list2); // list.addAll(list2) --> Addinf all elements of list2 in list1.
+        System.out.println("Adding all elements of list2 in list1: " + list1);
+        System.out.println();
+
+        list1.removeAll(list2); // list.removeAll(list2) --> removing all elements of list2  from list1 and common elements also get removed.
+        System.out.println("Removing all elements of list2 in list1: " + list1);
+        System.out.println();
+
+        System.out.println("Size of list1: " + list1.size()); // list1.size() --> gives size of the list.
+
+        list2.clear(); // list2.clear() --> delete all elements of list2.
+        System.out.println("Size of list2: "+list2.size());
+        System.out.println();
+
+
+        //To traverse the ArrayList
+
+        //1.Iterator
+        Iterator<Integer> iterator = list1.iterator();
+        while(iterator.hasNext()){
+            System.out.println("Elements: "+iterator.next());
+        }
+        System.out.println();
+
+        //2.Enhanced for loop
+        for(int element : list1){
+            System.out.println("Elements: "+element);
+        }
+        System.out.println();
+
+        ArrayList<Integer> list3 = new ArrayList<>();
+        list3.add(11);
+        list3.add(12);
+        list3.add(13);
+        System.out.println("Accesing element: "+list3.get(2)); // list3.get(index) --> fetch the element from given index.
+        System.out.println();
+
+        System.out.println("Before using set() list3: "+list3);
+        list3.set(1,22);   // list3.set(index,element) --> update the element in given index.
+        System.out.println("After using set() List3: "+list3);
+        System.out.println();
+
+        //toArray() --> used to convert in array
+        System.out.println("After converting ArrayList in array:");
+        Object[] arr = list3.toArray();
+        for(Object obj : arr){
+            System.out.println(obj);
+        }
+        System.out.println();
+
+        //contain() --> checks is given element present in arraylist or not? gives true/false.
+        System.out.println("Is 22 present in list3?: "+list3.contains(22));
+        System.out.println();
+
+        ArrayList<Integer> list4 = new ArrayList<>();
+        list4.add(110);
+        list4.add(12);
+        list4.add(103);
+        list4.add(212);
+        list4.add(123);
+        System.out.println("Printing list4: "+list4);
+        Collections.sort(list4);  // sort the list4 in ascending order.
+        System.out.println("Sorted list4(Ascending): "+list4);
+        Collections.sort(list4,Collections.reverseOrder()); // sort the list4 in descending order.
+        System.out.println("Sorted list4(Descending): "+list4);
+        System.out.println();
+
+        //clone() --> used to copy a list in another list
+        ArrayList<Integer> newList =  (ArrayList<Integer>)list4.clone();
+        System.out.println("New List: "+newList);
+
+        // emsureCapacity(100) --> Specifies the total elements the arraylist can contain.
+
+        System.out.println("Is my newList Empty? :"+newList.isEmpty());
+        System.out.println();
+
+        //indexOf(element) --> Return index of given element, if not found gives -1.
+        System.out.println("Index of 110 is: "+newList.indexOf(110));
+    }
+}
