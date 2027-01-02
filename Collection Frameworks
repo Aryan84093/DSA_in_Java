@@ -1,4 +1,4 @@
-//-------------------------------------------------------ARRAYLIST------------------------------------------------------------------------//
+//-------------------------------------------------------ARRAYLIST(List Interface)------------------------------------------------------------------------//
 
 package List;
 import java.util.*;
@@ -122,7 +122,7 @@ public class ArraylistMain {
     }
 }
 
-//----------------------------------------------------------------------LINKEDLIST-------------------------------------------------------------//
+//----------------------------------------------------------------------LINKEDLIST(List Interface)-------------------------------------------------------------//
 
 package List;
 
@@ -167,4 +167,33 @@ public class LinkedListMain {
         System.out.println(ll);
     }
 }
+
+//-----------------------------------------------------------------STACK(List Interface)---------------------------------------------------------------//
+
+package List;
+import java.util.Stack;
+
+public class StackMain {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+        st.push(10);
+        st.push(20);
+        st.push(30);
+        st.push(40);
+        st.push(50);
+        System.out.println(st);
+
+        st.pop(); // pop() --> removes top element from the stack i.e, 50.
+        System.out.println(st);
+
+        System.out.println(st.peek()); // peek() --> returs the top element of the stack i.e, 40.
+        System.out.println();
+
+        System.out.println(st.search(30)); // search()--> return the index of the element [index start from 1].
+        System.out.println();
+
+        System.out.println(st.empty());
+    }
+}
+
 
