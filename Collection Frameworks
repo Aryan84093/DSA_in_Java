@@ -121,3 +121,50 @@ public class ArraylistMain {
         System.out.println("Index of 110 is: "+newList.indexOf(110));
     }
 }
+
+//----------------------------------------------------------------------LINKEDLIST-------------------------------------------------------------//
+
+package List;
+
+import java.util.LinkedList;
+
+public class LinkedListMain {
+    public static void main(String[] args){
+        //CREATION OF LINKEDLIST
+        LinkedList<Integer> ll = new LinkedList<>();
+        ll.add(10);
+        ll.addFirst(1); // addFirst(element)--> add specified element at the beginning of the linkedList.
+        System.out.println(ll);
+        ll.addLast(101); // addLast(element)--> add specified element at the end of the linkedList.
+        System.out.println(ll);
+        System.out.println();
+
+        System.out.println(ll.getFirst()); // getFirst() --> return the first element of the linkedList.
+        System.out.println(ll.getLast());  // getLast() --> return the Last element of the linkedList.
+        System.out.println()
+        ;
+        System.out.println("Printing list before removing first element: "+ ll);
+        ll.removeFirst(); // removeFirst() --> Remove the first element from the linkedList.
+        System.out.println("Printing list after removing first element: " + ll);
+        System.out.println();
+        System.out.println("Printing list before removing last element: "+ ll);
+        ll.removeLast(); // removeFirst() --> Remove the Last element from the linkedList.
+        System.out.println("Printing list after removing last element: " + ll);
+        System.out.println();
+
+        ll.add(20);
+        ll.add(30);
+        ll.add(40);
+        System.out.println(ll.peek()); // peek()--> return the first element(head) of the linkedList.
+        System.out.println();
+
+        System.out.println("Printing the list Before poll: "+ ll);
+        System.out.println("Polling: " + ll.poll()); // poll() --> returns and removes the first element of  the Linkedlist.
+        System.out.println("Printing the list After poll: "+ ll);
+        System.out.println();
+
+        ll.offer(50); // offer(element)--> add the specified element at the end of the linkedList.
+        System.out.println(ll);
+    }
+}
+
