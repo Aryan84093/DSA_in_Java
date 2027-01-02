@@ -83,3 +83,5 @@ Foundational practice solutions for digit manipulation, number properties, prime
 **Basics of ArrayList (ArraylistMain.java)**: Demonstrates the hierarchy (Collection interface → List sub-interface → ArrayList class), object creation, traversal (Iterator and enhanced for loop), sorting (Collections.sort() in ascending and descending order), and core built-in methods (add, remove, addAll, removeAll, size, clear, get, set, toArray, contains, clone, isEmpty, indexOf, and ensureCapacity).
 
 **Basics of LinkedList (List/LinkedListMain.java)**: Demonstrates creating a LinkedList and exploring its built-in methods for both ends and queue-like operations (add, addFirst, addLast, getFirst, getLast, removeFirst, removeLast, peek, poll, and offer).
+
+**Basics of Stack (List/StackMain.java)**: Demonstrates the LIFO Stack class and its core built-in methods: push() (adds elements), pop() (removes the top element), peek() (returns the top element), search() (returns the 1-based position of an element from the top), and empty() (checks if the stack is empty).
